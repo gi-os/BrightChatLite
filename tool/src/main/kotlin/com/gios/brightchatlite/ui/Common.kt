@@ -149,7 +149,7 @@ class TextEditorScreen(
                     keyboardOptionsFlow = keyboardOptions,
                     submitLabel = submitLabel,
                     singleLine = singleLine,
-                    initialCaps = initialCaps,
+                    autoCapitalize = initialCaps,
                 )
             }
         }
